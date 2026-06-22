@@ -1,6 +1,6 @@
-# BrewBliss POS
+# Orynx POS
 
-Desktop-first, offline-ready coffee shop POS built with Laravel + MySQL for local WAMP deployment.
+Desktop-first perfume shop POS built with Laravel + MySQL for local WAMP deployment.
 
 ## Features
 
@@ -16,24 +16,24 @@ Desktop-first, offline-ready coffee shop POS built with Laravel + MySQL for loca
 
 ## Demo Credentials
 
-- Admin: `admin@coffeepos.test` / `password`
-- Cashier: `cashier@coffeepos.test` / `password`
+- Admin: `admin@orynx.test` / `password`
+- Cashier: `cashier@orynx.test` / `password`
 
 ## Local Setup (WAMP)
 
-1. Place project in `C:/wamp64/www/BrewBliss` (or preferred local folder).
+1. Place project in `C:/wamp64/www/Ornyx` (or preferred local folder).
 2. Install PHP dependencies:
    - `composer install`
 3. Create `.env` (if needed) and set:
-   - `APP_NAME="BrewBliss"`
-   - `APP_URL=http://127.0.0.1:8000` or your WAMP local URL
+   - `APP_NAME="Orynx"`
+   - `APP_URL=http://localhost/Ornyx/public`
    - `DB_CONNECTION=mysql`
    - `DB_HOST=127.0.0.1`
    - `DB_PORT=3306`
-   - `DB_DATABASE=brewbliss`
+   - `DB_DATABASE=ornyx`
    - `DB_USERNAME=root`
    - `DB_PASSWORD=`
-4. Create MySQL database `brewbliss` in phpMyAdmin.
+4. Create MySQL database `ornyx` in phpMyAdmin.
 5. Generate app key:
    - `php artisan key:generate`
 6. Run migrations and seed demo data:

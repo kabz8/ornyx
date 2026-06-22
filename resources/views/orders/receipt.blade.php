@@ -33,14 +33,14 @@
 <body onload="window.print()">
     <div class="receipt">
         @php
-            $shopName = \App\Models\Setting::getValue('shop_name', 'BrewBliss');
+            $shopName = \App\Models\Setting::getValue('shop_name', 'Ornyx Perfumes');
             $phone = \App\Models\Setting::getValue('phone_number', '');
-            $address = \App\Models\Setting::getValue('address', '');
-            $footer = \App\Models\Setting::getValue('receipt_footer_text', 'Thank you for visiting BrewBliss.');
-            $marketing = \App\Models\Setting::getValue('receipt_marketing_text', 'Sip. Smile. Repeat. Your daily brew, perfectly crafted at BrewBliss.');
+            $address = \App\Models\Setting::getValue('address', 'Gikambura, Kikuyu along Dagoretti Road near Jaza Supermarket');
+            $footer = \App\Models\Setting::getValue('receipt_footer_text', 'Thank you for visiting Ornyx Perfumes.');
+            $marketing = \App\Models\Setting::getValue('receipt_marketing_text', 'Thank you for partnering with Ornyx Perfumes to make you smell exquisite.');
             $tillNumber = \App\Models\Setting::getValue('till_number', '3306381');
             $logo = \App\Models\Setting::getValue('logo', '');
-            $defaultLogo = asset('branding/brew-bliss-black.png');
+            $defaultLogo = asset('branding/orynx-logo.png');
         @endphp
         <div class="center">
             <img src="{{ $logo ? asset('storage/'.$logo) : $defaultLogo }}" style="max-width:200px;max-height:72px;object-fit:contain;">

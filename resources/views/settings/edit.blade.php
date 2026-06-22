@@ -3,7 +3,7 @@
 <h5>Settings</h5>
 <form method="POST" action="{{ route('settings.update') }}" enctype="multipart/form-data">@csrf
     <div class="row">
-        <div class="col-md-6 mb-2"><label>Shop Name</label><input name="shop_name" class="form-control" value="{{ $settings['shop_name'] ?? 'BrewBliss' }}"></div>
+        <div class="col-md-6 mb-2"><label>Shop Name</label><input name="shop_name" class="form-control" value="{{ $settings['shop_name'] ?? 'Ornyx Perfumes' }}"></div>
         <div class="col-md-6 mb-2"><label>Phone</label><input name="phone_number" class="form-control" value="{{ $settings['phone_number'] ?? '' }}"></div>
         <div class="col-md-6 mb-2"><label>Address</label><input name="address" class="form-control" value="{{ $settings['address'] ?? '' }}"></div>
         <div class="col-md-6 mb-2"><label>Tagline</label><input name="tagline" class="form-control" value="{{ $settings['tagline'] ?? '' }}"></div>

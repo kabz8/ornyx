@@ -42,9 +42,9 @@
     .login-link:hover { text-decoration: underline; color: #000; }
 </style>
 @php
-    $shopName = \App\Models\Setting::getValue('shop_name', 'BrewBliss');
+    $shopName = \App\Models\Setting::getValue('shop_name', 'Ornyx Perfumes');
     $logo = \App\Models\Setting::getValue('logo', '');
-    $defaultLogo = asset('branding/brew-bliss-black.png');
+    $defaultLogo = asset('branding/orynx-logo.png');
 @endphp
 <div class="container login-wrap">
     <div class="row justify-content-center w-100">

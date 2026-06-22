@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ \App\Models\Setting::getValue('shop_name', 'BrewBliss') }} | Welcome</title>
+    <title>{{ \App\Models\Setting::getValue('shop_name', 'Ornyx Perfumes') }} | Welcome</title>
     <link rel="icon" type="image/png" href="{{ asset('branding/favicon.png') }}">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +27,7 @@
             background: #f3f4f6;
         }
         .logo {
-            width: min(420px, 88%);
+            width: min(302px, 63%);
             display: block;
             margin: 0 auto 20px;
         }
@@ -69,14 +69,14 @@
 </head>
 <body>
     @php
-        $shopName = \App\Models\Setting::getValue('shop_name', 'BrewBliss');
-        $tagline = \App\Models\Setting::getValue('tagline', 'Sip. Smile. Repeat. Your daily brew, perfectly crafted at BrewBliss.');
+        $shopName = \App\Models\Setting::getValue('shop_name', 'Ornyx Perfumes');
+        $tagline = \App\Models\Setting::getValue('tagline', 'Cosmetics shop — exquisite fragrances for every occasion.');
         $logo = \App\Models\Setting::getValue('logo', '');
-        $defaultLogo = asset('branding/brew-bliss-black.png');
+        $defaultLogo = asset('branding/orynx-logo.png');
     @endphp
     <div class="hero">
         <img class="logo" src="{{ $logo ? asset('storage/'.$logo) : $defaultLogo }}" alt="{{ $shopName }} logo">
-        <h1 class="welcome-text">POS</h1>
+        <h1 class="welcome-text">Perfumes</h1>
         <p class="tagline">{{ $tagline }}</p>
         <a href="{{ route('login') }}" class="btn btn-primary">Login</a>
     </div>

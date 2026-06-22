@@ -7,7 +7,7 @@
     <!-- CSRF Token -->
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
-    <title>{{ config('app.name', 'BrewBliss') }}</title>
+    <title>{{ config('app.name', 'Ornyx Perfumes') }}</title>
     <link rel="icon" type="image/png" href="{{ asset('branding/favicon.png') }}">
 
     <!-- Scripts -->
@@ -25,8 +25,8 @@
             <div class="container">
                 <a class="navbar-brand" href="{{ url('/') }}">
                     @php($logo = \App\Models\Setting::getValue('logo', ''))
-                    @php($defaultLogo = asset('branding/brew-bliss-black.png'))
-                    <img src="{{ $logo ? asset('storage/'.$logo) : $defaultLogo }}" alt="BrewBliss" style="height:46px;max-width:220px;object-fit:contain;">
+                    @php($defaultLogo = asset('branding/orynx-logo.png'))
+                    <img src="{{ $logo ? asset('storage/'.$logo) : $defaultLogo }}" alt="Ornyx Perfumes" style="height:46px;max-width:220px;object-fit:contain;">
                 </a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="{{ __('Toggle navigation') }}">
                     <span class="navbar-toggler-icon"></span>

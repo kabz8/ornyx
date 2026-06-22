@@ -16,7 +16,7 @@ class UserSeeder extends Seeder
     public function run()
     {
         User::updateOrCreate(
-            ['email' => 'admin@coffeepos.test'],
+            ['email' => 'admin@orynx.test'],
             [
                 'name' => 'Admin User',
                 'password' => Hash::make('password'),
@@ -26,7 +26,7 @@ class UserSeeder extends Seeder
         );
 
         User::updateOrCreate(
-            ['email' => 'cashier@coffeepos.test'],
+            ['email' => 'cashier@orynx.test'],
             [
                 'name' => 'Cashier User',
                 'password' => Hash::make('password'),

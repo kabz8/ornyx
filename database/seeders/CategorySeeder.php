@@ -15,7 +15,15 @@ class CategorySeeder extends Seeder
      */
     public function run()
     {
-        $categories = ['Tea & Hot Drinks', 'Pastries & Snacks', 'Milkshakes', 'Juices', 'Smoothies', 'Add-on'];
+        $categories = [
+            "Men's Fragrances",
+            "Women's Fragrances",
+            'Unisex Scents',
+            'Gift Sets',
+            'Body Mists & Lotions',
+            'Travel & Miniatures',
+        ];
+
         foreach ($categories as $name) {
             Category::updateOrCreate(['slug' => Str::slug($name)], [
                 'name' => $name,
