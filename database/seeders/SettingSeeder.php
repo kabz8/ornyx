@@ -16,14 +16,13 @@ class SettingSeeder extends Seeder
     {
         $defaults = [
             'shop_name' => 'Ornyx Perfumes',
-            'phone_number' => '254720176247',
+            'phone_number' => '+254 705 086438',
             'address' => 'Gikambura, Kikuyu along Dagoretti Road near Jaza Supermarket',
             'tagline' => 'Cosmetics shop — exquisite fragrances for every occasion.',
             'currency' => 'KES',
             'default_tax_rate' => '0',
             'receipt_footer_text' => 'Thank you for visiting Ornyx Perfumes.',
             'receipt_marketing_text' => 'Thank you for partnering with Ornyx Perfumes to make you smell exquisite.',
-            'till_number' => '3306381',
             'auto_print_receipt' => '0',
             'logo' => '',
         ];

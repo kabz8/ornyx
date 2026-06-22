@@ -53,7 +53,11 @@
                     <div class="mb-2"><input name="customer_name" class="form-control form-control-sm" placeholder="Customer name (optional)"></div>
                     <div class="mb-2">
                         <select name="order_type" class="form-select form-select-sm">
-                            <option value="">Order type</option><option value="dine-in">Dine-in</option><option value="takeaway">Takeaway</option>
+                            <option value="">Order type</option>
+                            <option value="walk-in">Walk-in</option>
+                            <option value="delivery">Delivery</option>
+                            <option value="pickup">Pick up</option>
+                            <option value="gift-order">Gift order</option>
                         </select>
                     </div>
                     <div class="mb-2">

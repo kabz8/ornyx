@@ -25,7 +25,7 @@ class PosCheckoutRequest extends FormRequest
     {
         return [
             'customer_name' => ['nullable', 'string', 'max:255'],
-            'order_type' => ['nullable', 'in:dine-in,takeaway'],
+            'order_type' => ['nullable', 'in:walk-in,delivery,pickup,gift-order'],
             'payment_method' => ['required', 'in:cash,mpesa,card'],
             'payment_reference' => ['nullable', 'string', 'max:255'],
             'amount_paid' => ['required', 'numeric', 'min:0'],

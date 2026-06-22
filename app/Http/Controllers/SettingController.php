@@ -9,7 +9,7 @@ class SettingController extends Controller
 {
     public function edit()
     {
-        $keys = ['shop_name', 'phone_number', 'address', 'tagline', 'currency', 'default_tax_rate', 'receipt_footer_text', 'receipt_marketing_text', 'till_number', 'logo', 'auto_print_receipt'];
+        $keys = ['shop_name', 'phone_number', 'address', 'tagline', 'currency', 'default_tax_rate', 'receipt_footer_text', 'receipt_marketing_text', 'logo', 'auto_print_receipt'];
         $settings = Setting::whereIn('key', $keys)->pluck('value', 'key');
         return view('settings.edit', compact('settings'));
     }

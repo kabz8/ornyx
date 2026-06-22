@@ -40,6 +40,43 @@
     .btn-black:hover { background: #000 !important; border-color: #000 !important; }
     .login-link { color: #111; text-decoration: none; font-weight: 500; }
     .login-link:hover { text-decoration: underline; color: #000; }
+    .demo-box {
+        margin-top: 1.25rem;
+        padding: 0.875rem 1rem;
+        border: 1px dashed #d1d5db;
+        border-radius: 10px;
+        background: #f9fafb;
+    }
+    .demo-box h6 {
+        margin: 0 0 0.625rem;
+        font-size: 0.8125rem;
+        font-weight: 700;
+        color: #374151;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+    }
+    .demo-row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 0.75rem;
+        padding: 0.375rem 0;
+        font-size: 0.875rem;
+    }
+    .demo-row + .demo-row { border-top: 1px solid #e5e7eb; margin-top: 0.25rem; padding-top: 0.625rem; }
+    .demo-meta { color: #4b5563; line-height: 1.35; }
+    .demo-meta strong { color: #111827; font-weight: 600; }
+    .demo-use {
+        border: 1px solid #111;
+        background: #fff;
+        color: #111;
+        border-radius: 999px;
+        padding: 0.25rem 0.75rem;
+        font-size: 0.75rem;
+        font-weight: 700;
+        white-space: nowrap;
+    }
+    .demo-use:hover { background: #111; color: #fff; }
 </style>
 @php
     $shopName = \App\Models\Setting::getValue('shop_name', 'Ornyx Perfumes');
@@ -87,6 +124,24 @@
                                 </div>
                                 <button type="submit" class="btn btn-black w-100">{{ __('Login') }}</button>
                             </form>
+
+                            <div class="demo-box">
+                                <h6>Demo Accounts</h6>
+                                <div class="demo-row">
+                                    <div class="demo-meta">
+                                        <strong>Admin</strong><br>
+                                        admin@orynx.test / password
+                                    </div>
+                                    <button type="button" class="demo-use" data-email="admin@orynx.test" data-password="password">Use</button>
+                                </div>
+                                <div class="demo-row">
+                                    <div class="demo-meta">
+                                        <strong>Cashier</strong><br>
+                                        cashier@orynx.test / password
+                                    </div>
+                                    <button type="button" class="demo-use" data-email="cashier@orynx.test" data-password="password">Use</button>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -94,4 +149,12 @@
         </div>
     </div>
 </div>
+<script>
+    document.querySelectorAll('.demo-use').forEach(function (button) {
+        button.addEventListener('click', function () {
+            document.getElementById('email').value = button.dataset.email;
+            document.getElementById('password').value = button.dataset.password;
+        });
+    });
+</script>
 @endsection

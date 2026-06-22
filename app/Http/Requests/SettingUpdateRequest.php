@@ -32,7 +32,6 @@ class SettingUpdateRequest extends FormRequest
             'default_tax_rate' => ['required', 'numeric', 'min:0'],
             'receipt_footer_text' => ['nullable', 'string', 'max:500'],
             'receipt_marketing_text' => ['nullable', 'string', 'max:500'],
-            'till_number' => ['nullable', 'string', 'max:100'],
             'auto_print_receipt' => ['nullable', 'boolean'],
             'logo' => ['nullable', 'image', 'max:2048'],
         ];

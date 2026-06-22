@@ -34,11 +34,10 @@
     <div class="receipt">
         @php
             $shopName = \App\Models\Setting::getValue('shop_name', 'Ornyx Perfumes');
-            $phone = \App\Models\Setting::getValue('phone_number', '');
+            $phone = \App\Models\Setting::getValue('phone_number', '+254 705 086438');
             $address = \App\Models\Setting::getValue('address', 'Gikambura, Kikuyu along Dagoretti Road near Jaza Supermarket');
             $footer = \App\Models\Setting::getValue('receipt_footer_text', 'Thank you for visiting Ornyx Perfumes.');
             $marketing = \App\Models\Setting::getValue('receipt_marketing_text', 'Thank you for partnering with Ornyx Perfumes to make you smell exquisite.');
-            $tillNumber = \App\Models\Setting::getValue('till_number', '3306381');
             $logo = \App\Models\Setting::getValue('logo', '');
             $defaultLogo = asset('branding/orynx-logo.png');
         @endphp
@@ -48,7 +47,6 @@
         <div class="center strong">{{ $shopName }}</div>
         <div class="center meta">{{ $phone }}</div>
         <div class="center meta">{{ $address }}</div>
-        <div class="center meta">Till No: {{ $tillNumber }}</div>
         <div class="line"></div>
         <div class="meta">Receipt No: {{ $order->order_number }}</div>
         <div class="meta">You were served by: {{ auth()->user()->name ?? ($order->user->name ?? 'Cashier') }}</div>
